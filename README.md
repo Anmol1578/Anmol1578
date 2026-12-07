@@ -16,7 +16,7 @@ I build the backend systems behind LLM applications: REST APIs, RAG pipelines, v
 
 <b>EliteMind</b> — Local-First AI Conversation Manager  <a href="https://github.com/Anmol1578/Elite-Mind">Repo</a>          <b>Cyvion</b> — Real-Time Messaging Platform    <a href="https://github.com/Anmol1578/Cyvion-Chat">Repo</a> · <a href="https://cyvion-chat.onrender.com">Live</a>
 
-<b>TripSynth-AI</b> — Make Trip Plans                   <a href="https://github.com/Anmol1578/Travel-AI-Itinerary">Repo</a> · <a href="https://travel-ai-itinerary-2.onrender.com">Live</a>   <b>SnapText</b> — Offline OCR Chrome Extension  <a href="https://github.com/Anmol1578/Snap-Text">Repo</a>
+<b>TripSynth-AI</b> — Make Trip Plans                   <a href="https://github.com/Anmol1578/TripSynth-A">Repo</a> · <a href="tripsynth-ai.onrender.com/">Live</a>   <b>SnapText</b> — Offline OCR Chrome Extension  <a href="https://github.com/Anmol1578/Snap-Text">Repo</a>
 
 <b>Movie Watchlist API</b> — Watchlist Backend          <a href="https://github.com/Anmol1578/Movie-Watchlist-Api">Repo</a> · <a href="https://movie-watchlist-api-m5sx.onrender.com">Live API</a>
 </pre>
