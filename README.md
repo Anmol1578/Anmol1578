@@ -12,7 +12,7 @@ I build the backend systems behind LLM applications: REST APIs, RAG pipelines, v
 ## Projects
 
 <pre>
-<b>Roamify</b> — AI Stay Discovery App                  <a href="https://github.com/Anmol1578/Roamify">Repo</a>          <b>Vortex</b> — Multi-Agent AI Platform         <a href="https://github.com/Anmol1578/Vortex-Multi-Agent-Ai">Repo</a> · <a href="https://vortex-multi-agent-ai.vercel.app/">Live</a>
+<b>Roamify</b> — Stay Discovery App                     <a href="https://github.com/Anmol1578/Roamify">Repo</a>          <b>Vortex</b> — Multi-Agent AI Platform         <a href="https://github.com/Anmol1578/Vortex-Multi-Agent-Ai">Repo</a> · <a href="https://vortex-multi-agent-ai.vercel.app/">Live</a>
 
 <b>EliteMind</b> — Local-First AI Conversation Manager  <a href="https://github.com/Anmol1578/Elite-Mind">Repo</a>          <b>Cyvion</b> — Real-Time Messaging Platform    <a href="https://github.com/Anmol1578/Cyvion-Chat">Repo</a> · <a href="https://cyvion-chat.onrender.com">Live</a>
 
