@@ -1,24 +1,24 @@
 <h1 align="center">Anmol Yadav</h1>
-<p align="center"><b>Backend Engineer x App Developer</b></p>
+<p align="center"><b>Backend Engineer x AI Systems</b></p>
 
-I build the backend systems behind LLM applications: REST APIs, RAG pipelines, vector search, and agent workflows, engineered for reliability, low latency, and clean service boundaries.
+I build full-stack products, backend APIs in **Go** and **TypeScript**, and **AI workflows** from scratch—caring mostly about clean architecture, speed, and shipping things that actually work in production.
 
-**Building:** RAG pipelines, agentic workflows, background job systems, and cloud-integrated backend services
+**Building:** Go backend services, multi-agent orchestration, RAG pipelines, and real-time AI apps
 
-**Sharpening:** Data structures & algorithms, low-level design, advanced SQL, and backend system design
+**Sharpening:** Data structures & algorithms, Go concurrency patterns, LLM internals & retrieval evaluation, low-level design, and distributed systems
 
-**Exploring next:** Diving Into App development, Multi-agent orchestration, retrieval evaluation, and distributed job queues at scale
+**Exploring next:** High-throughput Go microservices, custom agent runtimes, inference optimization, and scalable job queues
 
 ## Projects
 
 <pre>
-<b>Roamify</b> — Stay Discovery App                     <a href="https://github.com/Anmol1578/Roamify">Repo</a>          <b>Vortex</b> — Multi-Agent AI Platform         <a href="https://github.com/Anmol1578/Vortex-Multi-Agent-Ai">Repo</a> · <a href="https://vortex-multi-agent-ai.vercel.app/">Live</a>
+<b>Agent-Board</b> — AI Collaborative Workspace     <a href="https://github.com/Anmol1578/Agent-Board">Repo</a> · <a href="https://agent-board-virid.vercel.app">Live</a>   <b>Roamify</b> — Stay Discovery App             <a href="https://github.com/Anmol1578/Roamify">Repo</a>
 
-<b>EliteMind</b> — Local-First AI Conversation Manager  <a href="https://github.com/Anmol1578/Elite-Mind">Repo</a>          <b>Cyvion</b> — Real-Time Messaging Platform    <a href="https://github.com/Anmol1578/Cyvion-Chat">Repo</a> · <a href="https://cyvion-chat.onrender.com">Live</a>
+<b>Vortex</b> — Multi-Agent AI Platform             <a href="https://github.com/Anmol1578/Vortex-Multi-Agent-Ai">Repo</a> · <a href="https://vortex-multi-agent-ai.vercel.app/">Live</a>   <b>Cyvion</b> — Real-Time Messaging Platform    <a href="https://github.com/Anmol1578/Cyvion-Chat">Repo</a> · <a href="https://cyvion-chat.onrender.com">Live</a>
 
-<b>TripSynth-AI</b> — Make Trip Plans                   <a href="https://github.com/Anmol1578/TripSynth-AI">Repo</a> · <a href="https://tripsynth-ai.onrender.com/">Live</a>   <b>SnapText</b> — Offline OCR Chrome Extension  <a href="https://github.com/Anmol1578/Snap-Text">Repo</a>
+<b>TripSynth-AI</b> — Make Trip Plans               <a href="https://github.com/Anmol1578/TripSynth-AI">Repo</a> · <a href="https://tripsynth-ai.onrender.com/">Live</a>   <b>SnapText</b> — Offline OCR Chrome Extension  <a href="https://github.com/Anmol1578/Snap-Text">Repo</a>
 
-<b>Movie Watchlist API</b> — Watchlist Backend          <a href="https://github.com/Anmol1578/Movie-Watchlist-Api">Repo</a> · <a href="https://movie-watchlist-api-m5sx.onrender.com">Live API</a>
+<b>Movie Watchlist API</b> — Watchlist Backend      <a href="https://github.com/Anmol1578/Movie-Watchlist-Api">Repo</a> · <a href="https://movie-watchlist-api-m5sx.onrender.com">Live</a>   <b>EliteMind</b> — Local-First AI Manager       <a href="https://github.com/Anmol1578/Elite-Mind">Repo</a>
 </pre>
 ---
 
